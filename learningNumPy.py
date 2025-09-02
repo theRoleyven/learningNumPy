@@ -35,8 +35,58 @@ import numpy as np
 # c=np.empty((2, 3))
 # print(a,b,c)
 ########################################
-# a=np.arange(10, 30, 5)
-# b=np.arange(0, 2, 0.3)
-# print(a)
-# print(b)
+a=np.arange(10, 30, 5)
+b=np.arange(0, 2, 0.3)
+print(a)
+print(b)
 ########################################
+# from numpy import pi
+# np.linspace(0, 2, 9) 
+# x = np.linspace(0, 2 * pi, 100)        
+# f = np.sin(x)
+# print(f)
+########################################
+# a=np.arange(3)
+# b=np.arange(12).reshape(6,2)
+# c=np.arange(12).reshape(2,3,2)
+# print(a, "\n")
+# print(b,"\n")
+# print(c,"\n")
+########################################
+# a = np.array([20, 30, 40, 50])
+# b = np.arange(4)
+# print(a+b)
+# print(a-b)
+# print(a*b)
+# print(b**2)
+# print(np.sin(a))
+# print(a<35)
+# ########################################
+# A = np.array([[1, 1],
+#               [0, 1]])
+# B = np.array([[2, 0],
+#               [3, 4]])
+# A * B   
+# A @ B   
+# A.dot(B)
+########################################
+# rg = np.random.default_rng(1)  
+# a = np.ones((2, 3), dtype=float)
+# b = rg.random((2, 3) )
+# a *= 3
+# print(a)
+# a *=b
+# print(a)
+# a+=b
+# print(a)
+# print(a.dtype.name)
+#########################################
+# rg = np.random.default_rng(1)
+# a = rg.random((2, 3))
+# print(a)
+#########################################
+# b = np.arange(12).reshape(3, 4)
+
+# print(b.sum())
+# print(b.min())
+# print(b.cumsum(axis=1))
